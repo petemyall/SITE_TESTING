@@ -1,26 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A detailed photo and journal record of Janet and Merlin's 2026 Vietnam Holiday.">
-  <title>Bailey's Vietnam Trip</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body class="index-page">
-  <div class="page-wrapper">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1a24">
 
-<h1 class="main-heading">VIETNAM</h1>
-<h2 class="subtitle">WE'LL BE WITH YOU SOON</h2>
+  <link rel="manifest" href="/JandMBailey/manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-180.png">
+  <link rel="icon" href="assets/icons/favicon-32.png">
+  <link rel="stylesheet" href="assets/style.css">
+
+  <title>Janet &amp; Merlin • Travels</title>
+</head>
+<body class="main-page">
+  <div class="page-wrapper">
+    <h1 class="main-heading">Janet &amp; Merlin's Travels</h1>
+    <h2 class="subtitle">Tap a trip to jump in</h2>
 
     <main>
-      
+      <section class="link-grid">
+        <a href="japan/index.html" class="card">
+          <img src="assets/images/thumbs/japan.jpg" alt="Grand Tour of Japan">
+          <p>Grand Tour of Japan<br>April 2025</p>
+        </a>
+        <a href="vietnam/" class="card">
+          <img src="assets/images/thumbs/vietnam.jpg" alt="Vietnam, Cambodia &amp; Laos">
+          <p>Vietnam,Cambodia &amp; Laos<br>January 2026</p>
+        </a>
+        <a href="index.html" class="card">
+          <img src="assets/images/thumbs/south-africa.jpg" alt="South Africa">
+          <p>Coming Soon</p>
+        </a>
+      </section>
     </main>
-   
+  </div>
 
-    <footer class="site-footer">
-      © Janet &amp; Merlin 2026
-    </footer>
-  
+  <div class="cruises-cta-wrap">
+    <a href="cruises/" class="cruise-banner-btn" aria-label="Cruise Photo Albums - Explore Our Voyages at Sea - Tap to View">
+      <span class="cruise-banner-icon" aria-hidden="true">🚢</span>
+      <span class="cruise-banner-text">
+        <span class="cruise-banner-title">Cruise Photo Albums</span>
+        <span class="cruise-banner-sub">Explore Our Voyages at Sea • Tap to View</span>
+      </span>
+      <span class="cruise-banner-wheel" aria-hidden="true">⎈</span>
+    </a>
+  </div>
+
+  <footer>
+    © Janet &amp; Merlin 2025 • <em>Travel is better with company!</em>
+  </footer>
+
+  <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/JandMBailey/service-worker.js')
+        .catch(err => console.error('SW registration failed:', err));
+    });
+  }
+  </script>
 </body>
 </html>
+
