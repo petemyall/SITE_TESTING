@@ -2,7 +2,7 @@
    1. FONTS & GLOBAL BASE
 -----------------------------------------------------*/
 @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&display=swap');
-vietnam-page 
+
 html, body {
   height: 100%;
   margin: 0;
@@ -114,11 +114,12 @@ body.main-page .description-box img {
 body.main-page .description-box p { margin-bottom: 10px; }
 body.main-page .description-box strong { color: #0077b6; font-size: 1.2em; }
 
-/* Cruise photo albums CTA above footer */
+/* Cruise history CTA above footer */
 .cruises-cta-wrap {
   display: flex;
   justify-content: center;
   padding: 0 1rem 1.1rem;
+  margin-top: auto;
 }
 
 .cruise-banner-btn {
@@ -186,6 +187,37 @@ body.main-page .description-box strong { color: #0077b6; font-size: 1.2em; }
   line-height: 1;
   color: #d4b05a;
   flex-shrink: 0;
+}
+
+/* Cruises page Google Photo album buttons */
+.cruises-album-grid {
+  max-width: 760px;
+  margin: 24px auto;
+}
+
+.cruise-album-btn {
+  padding: 14px 18px;
+  color: #102538;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(16, 37, 56, 0.18);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.cruise-album-btn:hover,
+.cruise-album-btn:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.14);
+  background: #ffffff;
+}
+
+.cruise-album-btn strong {
+  color: #0f2235;
+}
+
+.cruise-album-btn small {
+  color: #b30000;
+  font-weight: 600;
+  opacity: 0.95;
 }
 
 /* 2.2 JOURNAL /JAPAN & VIETNAM JOURNAL DESCRIPTION BOXES */
@@ -849,11 +881,57 @@ body.hiroshima-page .description-box li {
     font-size: 0.75rem;
   }
 
-  /* 4.7 FOOTER SIZE ON MOBILE */
+  /* 4.7 FOOTER & MODERN PHONE RESPONSIVE TWEAKS */
   footer { 
     font-size: 0.8em; 
+    padding-left: calc(8px + env(safe-area-inset-left));
+    padding-right: calc(8px + env(safe-area-inset-right));
+  }
+
+  .cruises-cta-wrap {
+    padding: 0 calc(12px + env(safe-area-inset-left)) 0.9rem calc(12px + env(safe-area-inset-right));
+  }
+
+  .cruise-banner-btn {
+    gap: 0.6rem;
+    padding: 0.65rem 0.95rem;
+    min-height: 44px;
+  }
+
+  .cruise-banner-icon {
+    font-size: 1.45rem;
+  }
+
+  .cruise-banner-title {
+    font-size: 0.98rem;
+  }
+
+  .cruise-banner-sub {
+    font-size: 0.74rem;
+  }
+
+  .cruise-banner-wheel {
+    font-size: 1.1rem;
+  }
+
+  .cruises-album-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin: 16px auto;
+    padding: 0 4px;
+  }
+
+  .cruise-album-btn {
+    min-height: 48px;
+    padding: 12px 14px;
+  }
+
+  .back-btn {
+    min-height: 40px;
+    padding: 8px 14px;
+    display: inline-flex;
+    align-items: center;
   }
 }
 
 /* -------------------- END --------------------------*/
-

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1a24">
+
+  <link rel="manifest" href="/JandMBailey/manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-180.png">
+  <link rel="icon" href="../assets/icons/favicon-32.png">
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <title>Janet and Merlin's Cruise History</title>
+</head>
+<body class="main-page cruises-page">
+  <div class="page-wrapper">
+    <div class="header-row">
+      <a href="../index.html" class="back-btn">← Home</a>
+    </div>
+
+    <h1 class="main-heading">Janet and Merlin's Cruise History</h1>
+    <h2 class="subtitle">Tap a voyage to open its Google Photo album</h2>
+
+    <main>
+      <section class="button-grid cruises-album-grid" aria-label="Cruise Photo Albums">
+        <a href="https://photos.app.goo.gl/replace-cruise-1" class="btn-card cruise-album-btn" target="_blank" rel="noopener noreferrer">
+          <strong>🚢 Voyage 1 — Mediterranean &amp; Greek Isles</strong>
+          <small>Open Google Photo Album ↗</small>
+        </a>
+
+        <a href="https://photos.app.goo.gl/replace-cruise-2" class="btn-card cruise-album-btn" target="_blank" rel="noopener noreferrer">
+          <strong>🌊 Voyage 2 — Norwegian Fjords</strong>
+          <small>Open Google Photo Album ↗</small>
+        </a>
+
+        <a href="https://photos.app.goo.gl/replace-cruise-3" class="btn-card cruise-album-btn" target="_blank" rel="noopener noreferrer">
+          <strong>⚓ Voyage 3 — Add Your Next Cruise</strong>
+          <small>Open Google Photo Album ↗</small>
+        </a>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    © Janet &amp; Merlin 2025 • <em>Travel is better with company!</em>
+  </footer>
+
+  <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/JandMBailey/service-worker.js')
+        .catch(err => console.error('SW registration failed:', err));
+    });
+  }
+  </script>
+</body>
+</html>
