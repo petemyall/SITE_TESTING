@@ -933,5 +933,70 @@ body.hiroshima-page .description-box li {
     align-items: center;
   }
 }
+@media (max-width: 599px) {
+  body.index-page .main-heading {
+    margin: 10px 8px 4px;
+    font-size: 1.45em;
+  }
+
+  body.index-page .subtitle {
+    margin-top: 0;
+    margin-bottom: 4px;
+    font-size: 1.1em;
+  }
+
+  body.main-page .link-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin: 8px auto;
+    width: 96%;
+  }
+
+  body.main-page .card {
+    border-radius: 8px;
+  }
+
+  body.main-page .card img {
+    max-width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+  }
+
+  body.main-page .card p {
+    margin: 4px 4px 6px;
+    font-size: 0.7rem;
+    line-height: 1.2;
+  }
+
+  body.main-page .cruises-cta-wrap {
+    padding: 0 10px 0.55rem;
+    margin-top: 2px;
+  }
+
+  body.main-page .cruise-banner-btn {
+    max-width: 340px;
+    padding: 0.4rem 0.8rem;
+    gap: 0.5rem;
+  }
+
+  body.main-page .cruise-banner-icon {
+    font-size: 1.2rem;
+  }
+
+  body.main-page .cruise-banner-title {
+    font-size: 0.85rem;
+    line-height: 1.15;
+  }
+
+  body.main-page .cruise-banner-sub {
+    font-size: 0.66rem;
+    margin-top: 0.08rem;
+  }
+
+  body.main-page .cruise-banner-wheel {
+    font-size: 0.95rem;
+  }
+}
+
 
 /* -------------------- END --------------------------*/
